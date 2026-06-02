@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.hero-bg {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1625246333197-8c3c7c4c0f5d');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Animações suaves */
+section {
+    scroll-margin-top: 80px;
+}
+
+img {
+    transition: all 0.4s ease;
+}
